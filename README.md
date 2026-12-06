@@ -36,7 +36,7 @@ mvn test
 ```
 
 ## Walkthrough Video
-Video Link: [Add your Google Drive or Loom link here]
+Video Link: (https://www.loom.com/share/65c06982c16c47ff96e3da35774edf6e)
 
 ## AI Tools Usage
 ChatGPT was used to assist with structuring documentation, improving test case descriptions, and reviewing written content. Test execution results and outputs were checked against the actual application, API responses, and SQL results.
